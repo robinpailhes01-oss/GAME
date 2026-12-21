@@ -27,7 +27,7 @@ const Tabs = <K extends string>({ tabs, value, onChange }: { tabs: [K, string][]
   <View style={{ flexDirection: 'row', gap: 6, marginBottom: 10 }}>
     {tabs.map(([k, label]) => (
       <Pressable key={k} onPress={() => onChange(k)} style={[m.tab, value === k && { backgroundColor: C.ink }]}>
-        <Text style={{ fontWeight: '900', fontSize: 13, color: value === k ? '#fff' : C.ink }}>{label}</Text>
+        <Text numberOfLines={1} style={{ fontWeight: '900', fontSize: 11.5, color: value === k ? '#fff' : C.ink }}>{label}</Text>
       </Pressable>
     ))}
   </View>

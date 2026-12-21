@@ -16,6 +16,11 @@
 - Bloqué par les crédits : Higgsfield 0,44 crédit, Kie 2,05 crédits (une planche en coûte 4), clé OpenRouter expirée.
 - Méthode : une planche 3x3 sur fond magenta, puis découpe automatique (9 images pour le prix d'une).
 
+## Interface (21/12/2026)
+- 3 maquettes générées avec Higgsfield / Nano Banana 3 : `docs/maquettes/` (île, menu Construire, combat).
+- Écran principal et style commun (boutons, compteurs, panneaux) refaits par GPT-6.3 Astra via OpenRouter d'après ces maquettes : 0,43 $ dépensés sur 1 $ autorisé.
+- Pas encore au niveau des maquettes : fenêtres (onglets, cartes), écran de combat, île elle-même (sol plat à damier).
+
 ## Vérifié
 - Typage OK, export web OK, parcours testé dans un navigateur : construire → former → attaquer → victoire.
 - Pas encore testé sur un vrai téléphone (iPhone / Android).
