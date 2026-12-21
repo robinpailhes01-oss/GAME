@@ -1,6 +1,7 @@
 # Décisions — Arkipel
 
 - 2026-12-21 — Robin demande un jeu mobile de stratégie (construire, défendre, attaquer, temps de travaux, boutique) fait avec Expo. Raison : produit pensé mobile dès le départ.
+- 2026-12-21 — Robin veut des images générées pour tout, au niveau de qualité des grands jeux du genre. Raison : le rendu doit faire « vrai jeu ». Les dessins restent originaux (on ne copie pas les images d'un autre jeu).
 
 ## Choix proposés par Claude, à confirmer par Robin
 - Nom « Arkipel » et univers îles / corsaires (disponibilité du nom sur les stores non vérifiée).

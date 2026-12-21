@@ -1,4 +1,5 @@
 import React from 'react';
+import { Image, View } from 'react-native';
 import Svg, { Circle, Ellipse, G, Line, Path, Polygon, Rect } from 'react-native-svg';
 import { BType, TroopId, T } from '../game/data';
 
@@ -229,7 +230,23 @@ const Rubble = () => (
   </G>
 );
 
+// Illustrations peintes (fond transparent, 320x360, socle centré en bas). Les types absents gardent le dessin vectoriel.
+const ART: Partial<Record<BType, any>> = {
+  hq: require('../../assets/art/hq.png'), goldmine: require('../../assets/art/goldmine.png'), sawmill: require('../../assets/art/sawmill.png'),
+  goldstore: require('../../assets/art/goldstore.png'), woodstore: require('../../assets/art/woodstore.png'), barracks: require('../../assets/art/barracks.png'),
+  camp: require('../../assets/art/camp.png'), cannon: require('../../assets/art/cannon.png'), tower: require('../../assets/art/tower.png'),
+};
+
 export const BuildingSprite = React.memo(function BuildingSprite({ type, level, site, rubble, size = 64 }: { type: BType; level: number; site?: boolean; rubble?: boolean; size?: number }) {
+  const img = !rubble && !site ? ART[type] : null;
+  if (img) {
+    const k = size / 64, w = 94 * k, h = 105.75 * k; // socle ≈ largeur d'une case
+    return (
+      <View style={{ width: size, height: (size * 84) / 64 }}>
+        <Image source={img} style={{ position: 'absolute', left: (size - w) / 2, bottom: -7 * k, width: w, height: h }} resizeMode="contain" />
+      </View>
+    );
+  }
   return (
     <Svg width={size} height={(size * 84) / 64} viewBox="0 -4 64 84">
       {rubble ? <Rubble /> : site ? <Site /> : art(type, level)}
